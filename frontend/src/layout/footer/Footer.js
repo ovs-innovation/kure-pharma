@@ -177,7 +177,7 @@ const Footer = () => {
             </Link>
             <span className="text-white/15">|</span>
             <Link href="/terms-and-conditions" className="hover:text-[#FF9933] transition-colors">
-              Terms
+              Terms & Conditions
             </Link>
             <span className="text-white/15">|</span>
             <Link href="/shipping-policy" className="hover:text-[#FF9933] transition-colors">

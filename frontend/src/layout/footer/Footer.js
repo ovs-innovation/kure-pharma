@@ -171,7 +171,7 @@ const Footer = () => {
           <p>
             © {new Date().getFullYear()} Kure Pharma. {footer.copyright}
           </p>
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <div className="flex flex-wrap items-center justify-center sm:justify-end gap-x-3 gap-y-1">
             <Link href="/privacy-policy" className="hover:text-[#FF9933] transition-colors">
               Privacy
             </Link>
@@ -191,6 +191,11 @@ const Footer = () => {
             <Link href="/legal-disclaimer" className="hover:text-[#FF9933] transition-colors">
               Disclaimer
             </Link>
+            <span className="text-white/15">|</span>
+            <span className="whitespace-nowrap">
+              Developed by{" "}
+              <span className="font-semibold text-[#d4a831]">VastoraTech</span>
+            </span>
           </div>
         </div>
       </div>

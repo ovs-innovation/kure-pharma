@@ -11,7 +11,7 @@ class MyDocument extends Document {
       meta_description: "Quality medicines and pharmaceutical sourcing across India",
       meta_keywords: "pharma medicines oncology critical care kure pharma",
       meta_url: "https://kurepharma.com/",
-      meta_img: "/favicon.png",
+      meta_img: "https://kurepharma.com/og-image.png",
     };
 
     return { ...initialProps, setting };
@@ -19,10 +19,12 @@ class MyDocument extends Document {
 
   render() {
     const setting = this.props.setting;
+    const ogImage = setting?.meta_img || "https://kurepharma.com/og-image.png";
     return (
       <Html lang="en">
         <Head>
           <link rel="icon" href={setting?.favicon || "/favicon.png"} />
+          <link rel="apple-touch-icon" href={setting?.favicon || "/favicon.png"} />
           <link rel="preconnect" href="https://fonts.googleapis.com" />
           <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
           <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -33,7 +35,7 @@ class MyDocument extends Document {
               "Kure Pharma – Trusted Pharmaceutical Distributor"
             }
           />
-          <meta property="og:type" content="eCommerce Website" />
+          <meta property="og:type" content="website" />
           <meta
             property="og:description"
             content={
@@ -43,7 +45,7 @@ class MyDocument extends Document {
           />
           <meta
             name="keywords"
-            content={setting?.meta_keywords || "ecommenrce online store"}
+            content={setting?.meta_keywords || "pharma medicines oncology critical care kure pharma"}
           />
           <meta
             property="og:url"
@@ -51,14 +53,20 @@ class MyDocument extends Document {
               setting?.meta_url || "https://kurepharma.com/"
             }
           />
+          <meta property="og:image" content={ogImage} />
+          <meta property="og:image:secure_url" content={ogImage} />
+          <meta property="og:image:type" content="image/png" />
+          <meta property="og:image:width" content="1200" />
+          <meta property="og:image:height" content="630" />
           <meta
-            property="og:image"
+            property="og:image:alt"
             content={
-              setting?.meta_img ||
-              "/favicon.png"
-              // "https://res.cloudinary.com/dhqcwkpzp/image/upload/v1750844959/download_wfxk5k.webp"
+              setting?.meta_title ||
+              "Kure Pharma – Trusted Pharmaceutical Distributor"
             }
           />
+          <meta name="twitter:card" content="summary_large_image" />
+          <meta name="twitter:image" content={ogImage} />
         </Head>
         <body>
           <Main />

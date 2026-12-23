@@ -840,11 +840,10 @@ export const storeCustomization = {
   seo: {
     favicon: "/favicon.png",
     meta_description:
-      "Kure Pharma online store for daily essentials and wellness products",
-    meta_img:
-      "https://res.cloudinary.com/dkuwefj17/image/upload/v1636729752/facebook-page_j7alju.png",
-    meta_keywords: "e-commerce, online store",
-    meta_title: "Kure Pharma - Online Store",
+      "Quality medicines and pharmaceutical sourcing across India",
+    meta_img: "https://kurepharma.com/og-image.png",
+    meta_keywords: "pharma medicines oncology critical care kure pharma",
+    meta_title: "Kure Pharma – Trusted Pharmaceutical Distributor",
     meta_url: "https://kurepharma.com/",
   },
 };

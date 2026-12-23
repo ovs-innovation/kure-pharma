@@ -13,13 +13,25 @@ const DefaultSeo = () => {
         globalSetting?.meta_title ||
         "Kure Pharma – Trusted Pharmaceutical Distributor"
       }
+      description={
+        globalSetting?.meta_description ||
+        "Quality medicines and pharmaceutical sourcing across India"
+      }
       openGraph={{
         type: "website",
-        locale: "en_IE",
+        locale: "en_IN",
         url: globalSetting?.meta_url || "https://kurepharma.com/",
         site_name:
           globalSetting?.meta_title ||
           "Kure Pharma – Trusted Pharmaceutical Distributor",
+        images: [
+          {
+            url: "https://kurepharma.com/og-image.png",
+            width: 1200,
+            height: 630,
+            alt: "Kure Pharma – Trusted Pharmaceutical Distributor",
+          },
+        ],
       }}
       twitter={{
         handle: "@handle",
